@@ -1,0 +1,14 @@
+body{
+background:black;
+color:cyan;
+text-align:center;
+font-family:Arial;
+padding-top:100px;
+}
+
+button{
+background:cyan;
+padding:10px 20px;
+border:none;
+cursor:pointer;
+}
